@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486483258219",
+    "project_id": "comprauai-9672f",
+    "storage_bucket": "comprauai-9672f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486483258219:android:79548a57a682653a887a2e",
+        "android_client_info": {
+          "package_name": "com.example.ecp3na_comprauai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE2paPYZsg4NwUa2JpaSar_60Nju7mZE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
